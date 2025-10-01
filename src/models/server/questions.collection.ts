@@ -67,7 +67,7 @@ export default async function createQuestionsCollection() {
 
   //create indexes
 
-  await Promise.all([
+  /* await Promise.all([
     tablesDB.createIndex({
       databaseId: db,
       tableId: questionsCollection,
@@ -84,5 +84,5 @@ export default async function createQuestionsCollection() {
       columns: ["content"],
       orders: ["asc"],
     }),
-  ]);
+  ]); */
 }
